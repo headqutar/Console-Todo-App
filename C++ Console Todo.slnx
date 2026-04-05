@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="C++ Console Todo.vcxproj" Id="83bb87b8-0d31-4a60-9a6f-6e1ea26504a9" />
+</Solution>
